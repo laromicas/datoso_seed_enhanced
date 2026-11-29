@@ -1,45 +1,48 @@
-![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png)
+![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png?raw=true)
 
-# Datoso Seed Enhanced ROMS
+# Datoso Seed Enhanced ROMs
 
-Datoso is a WIP Python command line tool to download and organize your Dat Roms.
-As today the tool supports dat-omatic, redump, and translated-english dats.
-It merges all the dats in a tree folder structure thought to use with Emulators rather than dats.
-The dat file format must be compatible with [ROMVault](https://www.romvault.com/).
+[Datoso](https://github.com/laromicas/datoso) is a Python command line tool that downloads DAT files and organizes
+them into a [ROMVault](https://www.romvault.com/)-compatible DatRoot.
+This seed adds the Enhanced ROMs Collection: enhanced versions and hacks of Sega and Super Famicom games.
 
-Datoso Seed Enhanced includes:
- - 32X MD+ Dat
- - 32X MSU-MD Dat
- - Sega CD Hacks Dat
- - Mega Drive Enhanced Colors Dat
- - Mega Drive MD+ Dat
- - Mega Drive Mode 1 CD Dat
- - Mega Drive MSU-MD Dat
- - Super Famicom Enhanced Colors Dat
- - Super Famicom Speed Hacks Dat
- - Super Famicom MSU-SFC Dat
+## What it fetches
 
+The DATs of the [Enhanced ROMs Collection (2025)](https://archive.org/details/Enhanced-ROMs-2025) on Internet Archive,
+based on ChadMaster's enhanced archives:
+
+- 32X MD+ and MSU-MD
+- Sega CD hacks
+- Mega Drive Enhanced Colors, MD+, Mode 1 CD and MSU-MD
+- Super Famicom Enhanced Colors, Speed Hacks and MSU-SFC (MSU1)
+
+Downloads go through [datoso-plugin-internetarchive](https://github.com/laromicas/datoso_plugin_internetarchive),
+installed as a dependency. This seed replaces the retired `datoso_seed_sfc_*` seeds.
 
 ## Installation
 
-Datoso requires python 3.11+.
+Requires Python 3.11+. Use pip (a virtual environment is recommended):
 
-Use pip (recommended to use a virtual environment):
-
-``` bash
-# Install datoso base (doesn't do much without real plugins)
-pip install datoso_seed_enhanced
-
+```bash
+pip install datoso-seed-enhanced
+pip install "datoso[enhanced]"   # same, through datoso's extras
 ```
 
 ## Usage
 
-Check [Datoso](https://github.com/laromicas/datoso) for usage.
+```bash
+datoso enhanced --fetch --process     # or -f -p
+datoso enhanced -f -p --use-internal  # datoso's downloader instead of the internetarchive library
+datoso enhanced -h                    # every option
+```
 
+Options apply to that run; make one permanent with e.g.
+`datoso config --set INTERNET_ARCHIVE.IADownloadUtility False`.
+See [Datoso](https://github.com/laromicas/datoso) for configuration and the other commands.
 
 ## TODO
 
--   Tests
+- Tests
 
 ## Contributing
 
