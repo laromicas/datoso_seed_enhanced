@@ -1,0 +1,60 @@
+{
+ "source": "",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Sega - Mega Drive - MD+ (2026-10-29).dat",
+   "kind": "file",
+   "class": "EnhancedDat",
+   "header": {
+    "name": "Sega - Mega Drive - MD+",
+    "description": "Sega - Mega Drive - MD+",
+    "category": "Standard DatFile",
+    "version": "2026-10-29",
+    "date": "2026-10-29 (yy/mm/dd)",
+    "author": "John Doe",
+    "email": "-insert email-",
+    "homepage": "-insert homepage-",
+    "url": "-insert url-",
+    "comment": "-insert comment-",
+    "clrmamepro": null
+   },
+   "name": "Sega - Mega Drive - MD+",
+   "seed": "enhanced",
+   "date": "2026-10-29",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Mega Drive - Genesis/MD+",
+    "target": "Consoles/Sega/Mega Drive - Genesis/MD+/Sega - Mega Drive - MD+ (2026-10-29).dat"
+   }
+  }
+ ]
+}
