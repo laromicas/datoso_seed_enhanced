@@ -1,0 +1,31 @@
+{
+ "seed": "enhanced",
+ "captured": "2026-12-22",
+ "notes": "The archive.org item Enhanced-ROMs-2025: its metadata with the 2 newest files of 'DATs' that have a local backup copy (rebuilt, DATs cut) and their downloads.",
+ "responses": [
+  {
+   "url": "https://archive.org/download/Enhanced-ROMs-2025/DATs/DATs%20%5BEnhanced%5D%20Collection%20-%202026-05-22.zip",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/zip"
+   },
+   "body": "files/download/DATs [Enhanced] Collection - 2026-05-22.zip"
+  },
+  {
+   "url": "https://archive.org/download/Enhanced-ROMs-2025/DATs/DATs%20%5BEnhanced%5D%20Collection%20-%202026-05-24.zip",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/zip"
+   },
+   "body": "files/download/DATs [Enhanced] Collection - 2026-05-24.zip"
+  },
+  {
+   "url": "https://archive.org/metadata/Enhanced-ROMs-2025",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json"
+   },
+   "body": "files/metadata-Enhanced-ROMs-2025.json"
+  }
+ ]
+}
