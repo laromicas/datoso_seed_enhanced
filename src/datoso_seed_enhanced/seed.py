@@ -1,4 +1,4 @@
-"""The 2.0 definition of the seed (datoso 2 uses it from phase 8 of the overhaul; until then the 1.x modules)."""
+"""The definition of the seed."""
 from datoso.seed import DatInfo, FetchContext, NameContext, NameParts, SeedDefinition, Source, last_group, split_name
 from datoso_fetch_internetarchive import fetch_item
 
