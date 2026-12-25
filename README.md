@@ -16,7 +16,7 @@ based on ChadMaster's enhanced archives:
 - Mega Drive Enhanced Colors, MD+, Mode 1 CD and MSU-MD
 - Super Famicom Enhanced Colors, Speed Hacks and MSU-SFC (MSU1)
 
-Downloads go through [datoso-plugin-internetarchive](https://github.com/laromicas/datoso_plugin_internetarchive),
+Downloads go through [datoso-fetch-internetarchive](https://github.com/laromicas/datoso_fetch_internetarchive),
 installed as a dependency. This seed replaces the retired `datoso_seed_sfc_*` seeds.
 
 ## Installation
